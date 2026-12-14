@@ -7,10 +7,16 @@ import {
   TeamMember,
 } from '../types';
 
-export const HERO_BANNER_IMAGE = '/src/assets/images/hero_justicia_peru_1797212146077.jpg';
-export const JUSTIFICACION_IMAGE = '/src/assets/images/justificacion_balanza_1797212144669.jpg';
-export const AUDIENCIA_IMAGE = '/src/assets/images/audiencia_preventiva_1797212147101.jpg';
-export const PROCESS_CAPTURE_IMAGE = '/assets/aistudio/image_f5f278c6.png';
+import heroBannerImg from '../assets/images/hero_justicia_peru_1797212146077.jpg';
+import justificacionImg from '../assets/images/justificacion_balanza_1797212144669.jpg';
+import audienciaImg from '../assets/images/audiencia_preventiva_1797212147101.jpg';
+
+const BASE = import.meta.env.BASE_URL;
+
+export const HERO_BANNER_IMAGE = heroBannerImg;
+export const JUSTIFICACION_IMAGE = justificacionImg;
+export const AUDIENCIA_IMAGE = audienciaImg;
+export const PROCESS_CAPTURE_IMAGE = `${BASE}assets/aistudio/image_f5f278c6.png`;
 
 export const VIDEO_STORYBOARD_SEGMENTS = [
   {
@@ -195,7 +201,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'jhon',
     name: 'Jhon Edison Ccorahua Amau',
-    photoSrc: '/assets/team/jhon_ccorahua.png',
+    photoSrc: `${BASE}assets/team/jhon_ccorahua.png`,
     photoAlt: 'Fotografía real de Jhon Edison Ccorahua Amau',
     career: '[Carrera profesional]',
     role: '[Rol en el equipo]',
@@ -205,7 +211,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'rosendo',
     name: 'Rosendo Delgado Aguirre',
-    photoSrc: '/assets/team/rosendo_delgado.png',
+    photoSrc: `${BASE}assets/team/rosendo_delgado.png`,
     photoAlt: 'Fotografía real de Rosendo Delgado Aguirre en obra de construcción',
     career: '[Carrera profesional]',
     role: '[Rol en el equipo]',
@@ -215,7 +221,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'integrante-3',
     name: '[Nombre completo del integrante 3]',
-    photoSrc: '/assets/aistudio/image_349a8717.png',
+    photoSrc: `${BASE}assets/aistudio/image_349a8717.png`,
     photoAlt: 'Fotografía real del tercer integrante del equipo',
     career: '[Carrera profesional]',
     role: '[Rol en el equipo]',
