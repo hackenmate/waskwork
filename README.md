@@ -2,16 +2,21 @@
 
 Sitio web universitario desarrollado para el curso **Gestión del Aprendizaje y Cultura Digital** de la **Universidad Continental**.
 
-## Publicación automática en GitHub Pages
+## Publicación en GitHub Pages
 
-Este repositorio ya incluye la configuración necesaria para publicarse gratuitamente en **GitHub Pages** mediante GitHub Actions:
+Tienes **dos formas** de publicar el sitio en GitHub Pages (evita elegir la carpeta `/ (root)` de la rama principal, ya que esa carpeta contiene el código fuente sin compilar y mostrará una página en blanco):
 
-1. Sube todo el proyecto a un repositorio en GitHub (en la rama `main` o `master`).
-2. En tu repositorio de GitHub, ingresa a **Settings > Pages**.
-3. En **Build and deployment > Source**, selecciona **GitHub Actions**.
-4. Cada `push` a `main` o `master` ejecutará automáticamente el flujo `.github/workflows/deploy.yml` y publicará la carpeta `dist/`.
+### Opción 1: Carpeta `/docs` (más rápida, sin Actions)
+1. Sube todo el proyecto a GitHub (incluyendo la carpeta `docs/` ya compilada).
+2. Ve a **Settings → Pages → Build and deployment**.
+3. En **Source**, elige **Deploy from a branch**.
+4. En **Branch**, selecciona `main` (o `master`) y la carpeta **`/docs`**, luego haz clic en **Save**.
 
-> También puedes generar una compilación manual en cualquier momento ejecutando `npm run build` y subiendo el contenido de `dist/`.
+### Opción 2: GitHub Actions (automática)
+1. Sube todo el proyecto a GitHub (en la rama `main` o `master`).
+2. Ve a **Settings → Pages → Build and deployment**.
+3. En **Source**, selecciona **GitHub Actions**.
+4. Cada `push` ejecutará `.github/workflows/deploy.yml` y publicará la carpeta `dist/`.
 
 ## Desarrollo local
 
